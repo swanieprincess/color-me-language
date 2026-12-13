@@ -139,7 +139,7 @@ Chinese.
 34. **Shrimp 새우 · えび · 蝦:** Japanese writes えび as "old man of the sea" (海老),
     because a shrimp's back is bent like a grandpa's. That's why it's eaten at
     New Year for a long life! In Korea, tiny salted shrimp help make kimchi.
-35. **Clam 바지락 · あさり · 花蛤:** Chinese calls it a "flower clam" for its pretty
+35. **Clam 조개 · あさり · 花蛤:** Chinese calls it a "flower clam" for its pretty
     shell, and Japanese あさり comes from "shallow," where it lives. In Japan,
     families dig for clams at the beach in spring.
 36. **Oyster 굴 · かき · 牡蠣:** Japanese and Chinese use the same characters, 牡蠣.

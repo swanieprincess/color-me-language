@@ -51,7 +51,7 @@ turtle and the polar bear here.
 | 32 | Blue Crab | 꽃게 | ガザミ | 梭子蟹 | shells & claws |
 | 33 | Snow Crab | 대게 | ズワイガニ | 雪蟹 | shells & claws |
 | 34 | Shrimp | 새우 | えび | 蝦 | shells & claws |
-| 35 | Clam | 바지락 | あさり | 花蛤 | shells & claws |
+| 35 | Clam | 조개 | あさり | 花蛤 | shells & claws |
 | 36 | Oyster | 굴 | かき | 牡蠣 | shells & claws |
 | 37 | Scallop | 가리비 | ほたて | 扇貝 | shells & claws |
 | 38 | Nautilus | 앵무조개 | オウムガイ | 鸚鵡螺 | shells & claws |

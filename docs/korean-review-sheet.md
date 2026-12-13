@@ -44,7 +44,7 @@ rough guide to the sound.
 | 32 | Blue Crab | **꽃게** | kkotge | "flower crab"; blue crab | ☐ |  |
 | 33 | Snow Crab | **대게** | daege | "bamboo crab" (bamboo-like legs); snow crab | ☐ |  |
 | 34 | Shrimp | **새우** | saeu | shrimp | ☐ |  |
-| 35 | Clam | **바지락** | bajirak | Manila clam (바지락칼국수) | ☐ |  |
+| 35 | Clam | **조개** | jogae | clam, the everyday word (changed from 바지락 by Swan 2026-12-13) | ☐ |  |
 | 36 | Oyster | **굴** | gul | oyster | ☐ |  |
 | 37 | Scallop | **가리비** | garibi | scallop | ☐ |  |
 | 38 | Nautilus | **앵무조개** | aengmujogae | "parrot shell"; nautilus | ☐ |  |
