@@ -39,6 +39,11 @@ Swan's next three books are one per alphabet: **English** (ABC), **Korean**
 Japanese covers katakana too are not decided yet. The Marine Life back cover
 announces them: "Coming soon: learn the alphabets!" with ABC / 가나다 / あいう.
 
+Chinese has no alphabet and thousands of characters, so a full book would be far
+too big (Swan, 2026-12-13). Idea under consideration: a fourth book of about
+**100 first characters** (numbers, sun, moon, water, fire, people, animals...).
+Not on the cover yet.
+
 ## 3. Insects — planned
 
 Candidates: ladybug, butterfly, bee, dragonfly, ant, grasshopper, beetle,
