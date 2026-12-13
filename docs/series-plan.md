@@ -32,17 +32,22 @@ snail 다슬기, frog and tadpole, carp, catfish, crayfish, soft-shell turtle �
 river otter, crane, mandarin duck, lotus) are kept as candidates for a later
 broad book.
 
-## Next: three alphabet books (Swan, 2026-12-13)
+## Alphabet pages inside Marine Life (Swan, 2026-12-13)
 
-Swan's next three books are one per alphabet: **English** (ABC), **Korean**
-(한글, 가나다) and **Japanese** (あいうえお). Titles, page counts and whether
-Japanese covers katakana too are not decided yet. The Marine Life back cover
-announces them: "Coming soon: learn the alphabets!" with ABC / 가나다 / あいう.
+**Replaces the plan for three separate alphabet books.** Marine Life gets one
+page per alphabet instead: **English** (A–Z, big and little letters),
+**Korean** (14 consonants + 10 vowels, with sounds) and **Japanese** (the 46
+hiragana in the traditional right-to-left table, with romaji). Each page ends
+with one big example letter showing stroke order (numbered strokes, arrows, an
+outlined letter to color) and a row to trace: **A**, **가** (ㄱ + ㅏ) and **あ**.
+Generator: `tools/alphabet_pages.py` (writes SVGs to paste into the book).
+The back cover says "Bonus: learn to write the alphabets!" with ABC / 가나다 / あいう.
+Where the pages sit in the book is not decided yet.
 
 Chinese has no alphabet and thousands of characters, so a full book would be far
 too big (Swan, 2026-12-13). Idea under consideration: a fourth book of about
 **100 first characters** (numbers, sun, moon, water, fire, people, animals...).
-Not on the cover yet.
+Not on the cover. A Chinese page is not planned yet either.
 
 ## 3. Insects — planned
 
