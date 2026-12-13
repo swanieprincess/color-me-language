@@ -48,7 +48,7 @@ turtle and the polar bear here.
 | 29 | Abalone | 전복 | あわび | 鮑魚 | shells & claws |
 | 30 | Hermit Crab | 소라게 | ヤドカリ | 寄居蟹 | shells & claws |
 | 31 | Conch | 소라고둥 | ホラガイ | 法螺 | shells & claws |
-| 32 | Blue Crab | 꽃게 | ガザミ | 梭子蟹 | shells & claws |
+| 32 | Crab | 게 | かに | 蟹 | shells & claws |
 | 33 | Snow Crab | 대게 | ズワイガニ | 雪蟹 | shells & claws |
 | 34 | Shrimp | 새우 | えび | 蝦 | shells & claws |
 | 35 | Clam | 조개 | はまぐり | 蛤蜊 | shells & claws |

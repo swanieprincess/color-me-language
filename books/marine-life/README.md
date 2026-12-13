@@ -28,7 +28,7 @@
 - Reef (3): coral, clownfish, sea anemone.
 - Soft sea life (7): octopus, long-arm octopus, squid, cuttlefish, jellyfish,
   starfish, sea urchin.
-- Shells & claws (10): abalone, hermit crab, conch, blue crab, snow
+- Shells & claws (10): abalone, hermit crab, conch, crab, snow
   crab, shrimp, clam, oyster, scallop, nautilus.
 - Whales & dolphins (4): dolphin, orca, humpback whale, blue whale.
 - Shore & sea (7): sea turtle, spotted seal, sea lion, walrus, polar bear,

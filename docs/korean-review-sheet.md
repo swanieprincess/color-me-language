@@ -41,7 +41,7 @@ rough guide to the sound.
 | 29 | Abalone | **전복** | jeonbok | abalone (전복죽 porridge) | ☐ |  |
 | 30 | Hermit Crab | **소라게** | sorage | "shell crab"; hermit crab | ☐ |  |
 | 31 | Conch | **소라고둥** | soragodung | conch / trumpet shell (horn: 나각) | ☐ |  |
-| 32 | Blue Crab | **꽃게** | kkotge | "flower crab"; blue crab | ☐ |  |
+| 32 | Crab | **게** | ge | crab, the everyday word (changed from 꽃게 by Swan 2026-12-13) | ☐ |  |
 | 33 | Snow Crab | **대게** | daege | "bamboo crab" (bamboo-like legs); snow crab | ☐ |  |
 | 34 | Shrimp | **새우** | saeu | shrimp | ☐ |  |
 | 35 | Clam | **조개** | jogae | clam, the everyday word (changed from 바지락 by Swan 2026-12-13) | ☐ |  |
