@@ -130,8 +130,8 @@ Chinese.
 31. **Conch 소라고둥 · ホラガイ · 法螺:** In temples, monks blow a big conch shell
     like a trumpet! Korea's royal marching band played one too, called a 나각.
     And when a conch moves out, a hermit crab may move in. ⚑
-32. **Crab 게 · かに · 蟹:** Korean 게 is just one syllable, one of the shortest
-    animal names in this book! Japanese かに is written with the same character as
+32. **Crab 꽃게 · かに · 蟹:** 꽃게 means "flower crab." Just 게 would sound almost
+    the same as 개, "dog"! Japanese かに is written with the same character as
     Chinese, 蟹. In Korea, crab in soy sauce is called a "rice thief" because it
     makes you want more rice!
 33. **Snow Crab 대게 · ズワイガニ · 雪蟹:** The 대 in 대게 means "bamboo," because
