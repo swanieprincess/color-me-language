@@ -32,6 +32,13 @@ snail 다슬기, frog and tadpole, carp, catfish, crayfish, soft-shell turtle �
 river otter, crane, mandarin duck, lotus) are kept as candidates for a later
 broad book.
 
+## Next: three alphabet books (Swan, 2026-12-13)
+
+Swan's next three books are one per alphabet: **English** (ABC), **Korean**
+(한글, 가나다) and **Japanese** (あいうえお). Titles, page counts and whether
+Japanese covers katakana too are not decided yet. The Marine Life back cover
+announces them: "Coming soon: learn the alphabets!" with ABC / 가나다 / あいう.
+
 ## 3. Insects — planned
 
 Candidates: ladybug, butterfly, bee, dragonfly, ant, grasshopper, beetle,
