@@ -2,7 +2,7 @@ page,animal,english,korean,japanese,hanja_chinese,group,trinkets,check
 1,shark,Shark,상어,さめ,鯊魚,fish,"waves, bubbles, a school of little fish, friendly smile (no sharp teeth showing)",
 2,whale shark,Whale Shark,고래상어,ジンベエザメ,鯨鯊,fish,"polka-dot skin, little fish swimming alongside, sun rays, bubbles",
 3,tuna,Tuna,참치,まぐろ,鮪魚,fish,"waves, bubbles, school of fish",
-4,salmon,Salmon,연어,さけ,鮭魚,fish,"waves, river rocks, bubbles, eggs",
+4,eel,Eel,장어,うなぎ,鰻魚,fish,"river-mouth rocks, bubbles, seaweed",
 5,mackerel,Mackerel,고등어,さば,鯖魚,fish,"waves, school of fish, bubbles",
 6,anchovy,Anchovy,멸치,かたくちいわし,鯷魚,fish,"school of tiny fish, bubbles, waves, seaweed",
 7,cod,Cod,대구,たら,鱈魚,fish,"cold waves, snowflakes, bubbles",
@@ -14,7 +14,7 @@ page,animal,english,korean,japanese,hanja_chinese,group,trinkets,check
 13,grouper,Grouper,다금바리,ハタ,石斑魚,fish,"rocky reef, branching coral, bubbles",다금바리 is the Jeju name; also 능성어 / 바리과 — check
 14,seahorse,Seahorse,해마,タツノオトシゴ,海馬,fish,"seagrass, bubbles, pearls, tiny shells",
 15,flying fish,Flying Fish,날치,トビウオ,飛魚,fish,"waves, sun, clouds, spray",
-16,eel,Eel,장어,うなぎ,鰻魚,fish,"river-mouth rocks, bubbles, seaweed",
+16,salmon,Salmon,연어,さけ,鮭魚,fish,"waves, river rocks, bubbles, eggs",
 17,anglerfish,Anglerfish,아귀,アンコウ,鮟鱇,fish,"glowing lure, dark-sea sparkles, bubbles",
 18,stingray,Stingray,가오리,えい,魟魚,fish,"sandy sea floor, shells, pebbles, bubbles",zh (also 鰩魚)
 19,coral,Coral,산호,さんご,珊瑚,reef,,

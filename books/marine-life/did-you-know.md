@@ -50,9 +50,9 @@ Chinese.
 3. **Tuna 참치 (chahm-chee) · まぐろ (mah-goo-roh) · 鮪魚 (way-yoo):** 참 means "true," and -치 is an old Korean ending
    for fish. ⚑ Japanese まぐろ may come from "true black," for its dark back.
    Tuna is a favorite in Japanese sushi and Korean 참치김밥.
-4. **Salmon 연어 (yuh-nuh) · さけ (sah-keh) · 鮭魚 (gway-yoo):** The -어 in 연어 means "fish." Japanese and Chinese
-   use the same character, 鮭. Salmon swim all the way home to the river where
-   they were born, and a town in Korea throws them a festival every fall!
+4. **Eel 장어 (jahng-uh) · うなぎ (oo-nah-gee) · 鰻魚 (mahn-yoo):** 장어 means "long
+   fish." Japanese and Chinese use the same character, 鰻. In Japan and Korea,
+   people eat eel in summer to feel strong.
 5. **Mackerel 고등어 (goh-dung-uh) · さば (sah-bah) · 鯖魚 (ching-yoo):** Japanese and Chinese write it 鯖: "fish" (魚)
    + "blue" (青), for its shiny blue back. Grilled 고등어 is a favorite family
    dinner in Korea.
@@ -88,9 +88,10 @@ Chinese.
 15. **Flying Fish 날치 (nahl-chee) · トビウオ (toh-bee-oo-oh) · 飛魚 (fay-yoo):** Korean 날, Japanese トビ and Chinese 飛
     all mean "fly"! Its tiny orange eggs are a colorful topping on Korean rice
     bowls and Japanese sushi.
-16. **Eel 장어 (jahng-uh) · うなぎ (oo-nah-gee) · 鰻魚 (mahn-yoo):** 장어 means "long fish." Japanese and Chinese use
-    the same character, 鰻. In Japan and Korea, people eat eel in summer to feel
-    strong.
+16. **Salmon 연어 (yuh-nuh) · さけ (sah-keh) · 鮭魚 (gway-yoo):** The -어 in 연어 means
+    "fish." Japanese and Chinese use the same character, 鮭. Salmon swim all the
+    way home to the river where they were born, and a town in Korea throws them
+    a festival every fall!
 17. **Anglerfish 아귀 (ah-gwee) · アンコウ (ahn-koh) · 鮟鱇 (ahn-kahng):** Japanese and Chinese share the same
     characters, 鮟鱇. ⚑ In old Korean stories, 아귀 is a creature that's always
     hungry, a perfect name for a fish with such a giant mouth!

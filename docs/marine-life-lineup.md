@@ -20,7 +20,7 @@ turtle and the polar bear here.
 | 1 | Shark | 상어 | さめ | 鯊魚 | fish |
 | 2 | Whale Shark | 고래상어 | ジンベエザメ | 鯨鯊 | fish |
 | 3 | Tuna | 참치 | まぐろ | 鮪魚 | fish |
-| 4 | Salmon | 연어 | さけ | 鮭魚 | fish |
+| 4 | Eel | 장어 | うなぎ | 鰻魚 | fish |
 | 5 | Mackerel | 고등어 | さば | 鯖魚 | fish |
 | 6 | Anchovy | 멸치 | かたくちいわし | 鯷魚 | fish |
 | 7 | Cod | 대구 | たら | 鱈魚 | fish |
@@ -32,7 +32,7 @@ turtle and the polar bear here.
 | 13 | Grouper | 다금바리 | ハタ | 石斑魚 | fish |
 | 14 | Seahorse | 해마 | タツノオトシゴ | 海馬 | fish |
 | 15 | Flying Fish | 날치 | トビウオ | 飛魚 | fish |
-| 16 | Eel | 장어 | うなぎ | 鰻魚 | fish |
+| 16 | Salmon | 연어 | さけ | 鮭魚 | fish |
 | 17 | Anglerfish | 아귀 | アンコウ | 鮟鱇 | fish |
 | 18 | Stingray | 가오리 | えい | 魟魚 | fish |
 | 19 | Coral | 산호 | さんご | 珊瑚 | reef |

@@ -9,7 +9,7 @@ small hand cleanup in Inkscape before tracing and print.
 |---|---|
 | 01 Shark | Cheeks have a light gray fill; make them white outlined ovals. |
 | 13 Grouper | Faint tint on the cheek; make it white. |
-| 16 Eel | A few petal outlines are broken; close or delete them. |
+| 04 Eel | A few petal outlines are broken; close or delete them. |
 | 20 Clownfish | Scale-pattern arcs in the bottom corners; erase. |
 | 31 Conch | Faint pink on the cheeks; make them white. |
 | 42 Humpback Whale | Wave curls overlap the whale's lower body, and a loose tail fluke floats underwater. Erase the wave lines on the body and the extra fluke (AI edits would not change it). |

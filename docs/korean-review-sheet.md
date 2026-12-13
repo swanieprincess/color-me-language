@@ -13,7 +13,7 @@ rough guide to the sound.
 | 1 | Shark | **상어** | sangeo | shark | ☐ |  |
 | 2 | Whale Shark | **고래상어** | goraesangeo | "whale shark" | ☐ |  |
 | 3 | Tuna | **참치** | chamchi | "true fish"; tuna | ☐ |  |
-| 4 | Salmon | **연어** | yeoneo | salmon | ☐ |  |
+| 4 | Eel | **장어** | jangeo | "long fish"; eel | ☐ |  |
 | 5 | Mackerel | **고등어** | godeungeo | mackerel | ☐ |  |
 | 6 | Anchovy | **멸치** | myeolchi | anchovy (멸치볶음, soup stock) | ☐ |  |
 | 7 | Cod | **대구** | daegu | "big mouth"; cod | ☐ |  |
@@ -25,7 +25,7 @@ rough guide to the sound.
 | 13 | Grouper | **다금바리** | dageumbari | grouper; the prized Jeju name (also 능성어, 자바리) | ☐ |  |
 | 14 | Seahorse | **해마** | haema | "sea horse" | ☐ |  |
 | 15 | Flying Fish | **날치** | nalchi | "flying fish" | ☐ |  |
-| 16 | Eel | **장어** | jangeo | "long fish"; eel | ☐ |  |
+| 16 | Salmon | **연어** | yeoneo | salmon | ☐ |  |
 | 17 | Anglerfish | **아귀** | agwi | anglerfish (아귀찜); also means "hungry ghost" | ☐ |  |
 | 18 | Stingray | **가오리** | gaori | ray / stingray (가오리찜) | ☐ |  |
 | 19 | Coral | **산호** | sanho | coral | ☐ |  |

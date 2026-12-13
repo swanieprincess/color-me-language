@@ -22,9 +22,9 @@
 
 ## Make-up (52)
 
-- Fish (18): shark, whale shark, tuna, salmon, mackerel, anchovy, cod,
+- Fish (18): shark, whale shark, tuna, eel, mackerel, anchovy, cod,
   pollock, hammerhead shark, cutlassfish, flounder, pufferfish, grouper,
-  seahorse, flying fish, eel, anglerfish, stingray.
+  seahorse, flying fish, salmon, anglerfish, stingray.
 - Reef (3): coral, clownfish, sea anemone.
 - Soft sea life (7): octopus, long-arm octopus, squid, cuttlefish, jellyfish,
   starfish, sea urchin.
