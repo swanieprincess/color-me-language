@@ -62,3 +62,18 @@ Keep it an even number of pages so the facing pairs stay left and right.
   number if the order changes.
 
 Words to double-check are marked in the `check` column of pages.csv.
+
+## Pronunciation (Swan, 2026-12-13)
+
+`pronunciation.csv` gives every animal's Korean, Japanese and Chinese name as an
+English reader would say it, broken into syllables (상어 → sahng-uh), plus the
+official spelling for checking: Revised Romanization, Hepburn romaji and pinyin
+with tones. Chinese is the Mandarin reading of the characters on the page.
+
+How to read the "say" spellings: ah as in *father*, eh as in *bed*, ee as in
+*see*, oh as in *go*, oo as in *moon*, uh as in *up*, ay as in *say*, ow and bow
+as in *cow*, die and tie as in *tie*, high as in *high*, shr as in *shirt*.
+Korean and Japanese have no strong stress, so every syllable is even. Mandarin
+tones are in the pinyin column only.
+
+To check: ⚑ 23 長蛸 — the Mandarin reading of 蛸 here is uncertain (xiāo / shāo).
