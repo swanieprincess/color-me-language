@@ -41,7 +41,7 @@ hiragana in the traditional right-to-left table, with romaji). Each page ends
 with one big example letter showing stroke order (numbered strokes, arrows, an
 outlined letter to color) and a row to trace: **A**, **가** (ㄱ + ㅏ) and **あ**.
 Generator: `tools/alphabet_pages.py` (writes SVGs to paste into the book).
-The back cover says "Bonus: learn to write the alphabets!" with ABC / 가나다 / あいう.
+The back cover does not mention them (Swan removed the block, 2026-12-13).
 Where the pages sit in the book is not decided yet.
 
 Chinese has no alphabet and thousands of characters, so a full book would be far
