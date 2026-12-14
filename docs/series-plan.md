@@ -42,12 +42,17 @@ with one big example letter showing stroke order (numbered strokes, arrows, an
 outlined letter to color) and a row to trace: **A**, **가** (ㄱ + ㅏ) and **あ**.
 Generator: `tools/alphabet_pages.py` (writes SVGs to paste into the book).
 The back cover does not mention them (Swan removed the block, 2026-12-13).
-Where the pages sit in the book is not decided yet.
+Two more pages go with them (Swan, 2026-12-14): **"Which way do I write?"**
+(the compass directions of East Asian stroke order, five stroke rules shown with
+三 川 十 日 小, and why the order is used) and **Chinese characters** (no alphabet;
+characters began as pictures: 日 山 魚 木 人 川, picture-words combined into 林 森 明,
+and one line on sound hints, 鯖 = 魚 + 青). Generators: `tools/directions_page.py`,
+`tools/chinese_page.py`. Where the pages sit in the book is not decided yet.
 
 Chinese has no alphabet and thousands of characters, so a full book would be far
 too big (Swan, 2026-12-13). Idea under consideration: a fourth book of about
 **100 first characters** (numbers, sun, moon, water, fire, people, animals...).
-Not on the cover. A Chinese page is not planned yet either.
+Not on the cover. The Chinese characters page above covers Chinese for now.
 
 ## 3. Insects — planned
 
