@@ -43,23 +43,28 @@ RULES = [
 ]
 
 def compass(cx, cy, r):
-    g = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#fff" stroke="#000" stroke-width="3"/>'
-    g += f'<circle cx="{cx}" cy="{cy}" r="{r-10}" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="3 5"/>'
-    # star points
-    k = r - 16
-    g += (f'<path d="M{cx} {cy-k} L{cx+12} {cy-12} L{cx+k} {cy} L{cx+12} {cy+12} L{cx} {cy+k} L{cx-12} {cy+12} '
-          f'L{cx-k} {cy} L{cx-12} {cy-12} Z" fill="#fff" stroke="#000" stroke-width="2.6" stroke-linejoin="round"/>')
-    g += f'<path d="M{cx} {cy-k} L{cx} {cy+k} M{cx-k} {cy} L{cx+k} {cy}" stroke="#000" stroke-width="1.4"/>'
-    for lab, dx, dy in [('N', 0, -r - 14), ('S', 0, r + 30), ('W', -r - 22, 8), ('E', r + 22, 8)]:
-        g += txt(cx + dx, cy + dy, lab, 24, 600, 'middle')
-    return g
+    """Swan's own compass (~/Documents/compass.svg), placed centred on (cx, cy), 2r+68 tall."""
+    import re
+    src = open(os.path.expanduser('~/Documents/compass.svg'), encoding='utf-8').read()
+    vb = [float(v) for v in re.search(r'viewBox="([^"]+)"', src).group(1).split()]
+    body = re.sub(r'^.*?<svg\b[^>]*>', '', src, flags=re.S).rsplit('</svg>', 1)[0]
+    body = re.sub(r'<sodipodi:namedview\b.*?(/>|</sodipodi:namedview>)', '', body, flags=re.S)
+    body = re.sub(r'\s(?:inkscape|sodipodi):[\w-]+="[^"]*"', '', body)
+    body = re.sub(r'\bid="([^"]+)"', r'id="cmp-\1"', body)
+    body = re.sub(r'url\(#([^)]+)\)', r'url(#cmp-\1)', body)
+    body = re.sub(r'href="#([^"]+)"', r'href="#cmp-\1"', body)
+    h = 2 * r + 68
+    sc = h / vb[3]
+    w = vb[2] * sc
+    return (f'<g id="swan-compass" transform="translate({cx - w/2:.3f},{cy - h/2:.3f}) scale({sc:.6f}) '
+            f'translate({-vb[0]},{-vb[1]})">{body}</g>')
 
 def build():
     b = f'<rect x="8" y="8" width="{W-16}" height="{H-16}" rx="46" fill="#fff" stroke="#000" stroke-width="7"/>'
     b += txt(W / 2, 100, 'Which way do I write?', 54, 700, 'middle', TITLE)
     b += txt(W / 2, 140, 'Chinese characters, Korean 한글 and Japanese かな follow the same directions.', 18, 500, 'middle')
     # compass + main idea
-    b += compass(150, 262, 78)
+    b += compass(152, 266, 78)
     b += (f'<path d="M290 200 L290 316" stroke="#000" stroke-width="5" stroke-linecap="round" marker-end="url(#ah)"/>'
           f'<path d="M322 214 L430 214" stroke="#000" stroke-width="5" stroke-linecap="round" marker-end="url(#ah)"/>')
     b += txt(322, 256, 'Strokes travel north to south', 21, 600)
