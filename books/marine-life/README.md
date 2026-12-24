@@ -16,9 +16,13 @@
   cover ("Marine Life · Volume 2", dolphin sample tags, "Meet 52 cute sea
   animals!", light baby-blue sky with bubbles instead of stars, Swan 2026-10-29). The front has an empty dashed frame (186 × 92 mm) for Swan's
   colored sea-animal drawing (Swan, 2026-10-29: she draws it). Spine sized for
-  60 pages (title, copyright, 6 "Did you know?" pages, 52 animals); re-run
-  KDP's cover calculator if the count changes. Delete the GUIDES and ART FRAME
-  layers before export.
+  64 pages (Swan, 2026-12-24: 6 front pages, 6 "Did you know?" pages, 52 animals; spine 0.1441 in);
+  re-run KDP's cover calculator if the count changes, e.g. for a title or copyright page.
+  Delete the GUIDES and ART FRAME layers before export.
+- Page numbers (Swan, 2026-12-24): straight through, 1–64. Front pages 1–6 (How to color,
+  Which way do I write?, English, Korean and Japanese alphabets, Chinese characters), "Did you
+  know?" 7–12, animals 13–64 (Shark 13 … Nori 64). In `marinelife.svg` the numbers are the
+  "Page numbers" layer; the animals' old traced 1–52 sit under white patches in that layer.
 
 ## Make-up (52)
 
