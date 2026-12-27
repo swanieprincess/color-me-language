@@ -1,0 +1,53 @@
+page,english,korean,korean_say,korean_romanized,japanese,japanese_say,japanese_romaji,chinese,chinese_say,chinese_pinyin
+1,Shark,상어,sahng-uh,sangeo,さめ,sah-meh,same,鯊魚,shah-yoo,shā yú
+2,Whale Shark,고래상어,goh-reh-sahng-uh,goraesangeo,ジンベエザメ,jeen-bay-zah-meh,jinbē zame,鯨鯊,jing-shah,jīng shā
+3,Tuna,참치,chahm-chee,chamchi,まぐろ,mah-goo-roh,maguro,鮪魚,way-yoo,wěi yú
+4,Eel,장어,jahng-uh,jangeo,うなぎ,oo-nah-gee,unagi,鰻魚,mahn-yoo,mán yú
+5,Mackerel,고등어,goh-dung-uh,godeungeo,さば,sah-bah,saba,鯖魚,ching-yoo,qīng yú
+6,Anchovy,멸치,myuhl-chee,myeolchi,かたくちいわし,kah-tah-koo-chee-ee-wah-shee,katakuchi iwashi,鯷魚,tee-yoo,tí yú
+7,Cod,대구,deh-goo,daegu,たら,tah-rah,tara,鱈魚,shweh-yoo,xuě yú
+8,Pollock,명태,myuhng-teh,myeongtae,すけとうだら,soo-keh-toh-dah-rah,suketōdara,明太魚,ming-tie-yoo,míng tài yú
+9,Hammerhead Shark,귀상어,gwee-sahng-uh,gwisangeo,シュモクザメ,shoo-moh-koo-zah-meh,shumokuzame,雙髻鯊,shwahng-jee-shah,shuāng jì shā
+10,Cutlassfish,갈치,gahl-chee,galchi,たちうお,tah-chee-oo-oh,tachiuo,帶魚,die-yoo,dài yú
+11,Flounder,광어,gwahng-uh,gwangeo,ひらめ,hee-rah-meh,hirame,比目魚,bee-moo-yoo,bǐ mù yú
+12,Pufferfish,복어,boh-guh,bogeo,ふぐ,foo-goo,fugu,河豚,huh-twoon,hé tún
+13,Grouper,다금바리,dah-gum-bah-ree,dageumbari,ハタ,hah-tah,hata,石斑魚,shr-bahn-yoo,shí bān yú
+14,Seahorse,해마,heh-mah,haema,タツノオトシゴ,tah-tsoo-noh-oh-toh-shee-goh,tatsunootoshigo,海馬,high-mah,hǎi mǎ
+15,Flying Fish,날치,nahl-chee,nalchi,トビウオ,toh-bee-oo-oh,tobiuo,飛魚,fay-yoo,fēi yú
+16,Salmon,연어,yuh-nuh,yeoneo,さけ,sah-keh,sake,鮭魚,gway-yoo,guī yú
+17,Anglerfish,아귀,ah-gwee,agwi,アンコウ,ahn-koh,ankō,鮟鱇,ahn-kahng,ān kāng
+18,Stingray,가오리,gah-oh-ree,gaori,えい,ay,ei,魟魚,hong-yoo,hóng yú
+19,Coral,산호,sahn-hoh,sanho,さんご,sahn-goh,sango,珊瑚,shahn-hoo,shān hú
+20,Clownfish,흰동가리,heen-dohng-gah-ree,huindonggari,クマノミ,koo-mah-noh-mee,kumanomi,小丑魚,shyow-choh-yoo,xiǎo chǒu yú
+21,Sea Anemone,말미잘,mahl-mee-jahl,malmijal,いそぎんちゃく,ee-soh-geen-chah-koo,isoginchaku,海葵,high-kway,hǎi kuí
+22,Octopus,문어,moo-nuh,muneo,たこ,tah-koh,tako,章魚,jahng-yoo,zhāng yú
+23,Long-arm Octopus,낙지,nahk-jee,nakji,テナガダコ,teh-nah-gah-dah-koh,tenagadako,長蛸,chahng-shyow,cháng xiāo
+24,Squid,오징어,oh-jing-uh,ojingeo,いか,ee-kah,ika,魷魚,yoh-yoo,yóu yú
+25,Cuttlefish,갑오징어,gah-boh-jing-uh,gabojingeo,こういか,koh-ee-kah,kōika,墨魚,mwoh-yoo,mò yú
+26,Jellyfish,해파리,heh-pah-ree,haepari,くらげ,koo-rah-geh,kurage,水母,shway-moo,shuǐ mǔ
+27,Starfish,불가사리,bool-gah-sah-ree,bulgasari,ひとで,hee-toh-deh,hitode,海星,high-shing,hǎi xīng
+28,Sea Urchin,성게,suhng-geh,seongge,うに,oo-nee,uni,海膽,high-dahn,hǎi dǎn
+29,Abalone,전복,juhn-bohk,jeonbok,あわび,ah-wah-bee,awabi,鮑魚,bow-yoo,bào yú
+30,Hermit Crab,소라게,soh-rah-geh,sorage,ヤドカリ,yah-doh-kah-ree,yadokari,寄居蟹,jee-joo-shyeh,jì jū xiè
+31,Conch,소라고둥,soh-rah-goh-doong,soragodung,ホラガイ,hoh-rah-guy,horagai,法螺,fah-lwoh,fǎ luó
+32,Crab,꽃게,koht-geh,kkotge,かに,kah-nee,kani,蟹,shyeh,xiè
+33,Snow Crab,대게,deh-geh,daege,ズワイガニ,zoo-why-gah-nee,zuwaigani,雪蟹,shweh-shyeh,xuě xiè
+34,Shrimp,새우,seh-oo,saeu,えび,eh-bee,ebi,蝦,shyah,xiā
+35,Clam,조개,joh-geh,jogae,はまぐり,hah-mah-goo-ree,hamaguri,蛤蜊,guh-lee,gé lí
+36,Oyster,굴,gool,gul,かき,kah-kee,kaki,牡蠣,moo-lee,mǔ lì
+37,Scallop,가리비,gah-ree-bee,garibi,ほたて,hoh-tah-teh,hotate,扇貝,shahn-bay,shàn bèi
+38,Nautilus,앵무조개,eng-moo-joh-geh,aengmujogae,オウムガイ,oh-moo-guy,ōmugai,鸚鵡螺,ying-woo-lwoh,yīng wǔ luó
+39,Sea Turtle,바다거북,bah-dah-guh-book,badageobuk,ウミガメ,oo-mee-gah-meh,umigame,海龜,high-gway,hǎi guī
+40,Dolphin,돌고래,dohl-goh-reh,dolgorae,イルカ,ee-roo-kah,iruka,海豚,high-twoon,hǎi tún
+41,Orca,범고래,buhm-goh-reh,beomgorae,シャチ,shah-chee,shachi,虎鯨,hoo-jing,hǔ jīng
+42,Humpback Whale,혹등고래,hohk-dung-goh-reh,hokdeunggorae,ザトウクジラ,zah-toh-koo-jee-rah,zatōkujira,座頭鯨,zwoh-toh-jing,zuò tóu jīng
+43,Blue Whale,대왕고래,deh-wahng-goh-reh,daewanggorae,シロナガスクジラ,shee-roh-nah-gah-soo-koo-jee-rah,shironagasukujira,藍鯨,lahn-jing,lán jīng
+44,Spotted Seal,점박이물범,juhm-bah-gee-mool-buhm,jeombagimulbeom,ゴマフアザラシ,goh-mah-foo-ah-zah-rah-shee,gomafuazarashi,斑海豹,bahn-high-bow,bān hǎi bào
+45,Sea Lion,바다사자,bah-dah-sah-jah,badasaja,アシカ,ah-shee-kah,ashika,海獅,high-shr,hǎi shī
+46,Walrus,바다코끼리,bah-dah-koh-kee-ree,badakokkiri,セイウチ,say-oo-chee,seiuchi,海象,high-shyahng,hǎi xiàng
+47,Polar Bear,북극곰,book-guk-gohm,bukgeukgom,ホッキョクグマ,hohk-kyoh-koo-goo-mah,hokkyokuguma,北極熊,bay-jee-shyohng,běi jí xióng
+48,Sea Otter,해달,heh-dahl,haedal,ラッコ,rahk-koh,rakko,海獺,high-tah,hǎi tǎ
+49,Kelp,다시마,dah-shee-mah,dasima,こんぶ,kohn-boo,konbu,昆布,kwun-boo,kūn bù
+50,Seagull,갈매기,gahl-meh-gee,galmaegi,かもめ,kah-moh-meh,kamome,海鷗,high-oh,hǎi ōu
+51,Wakame,미역,mee-yuhk,miyeok,わかめ,wah-kah-meh,wakame,裙帶菜,chwun-die-tsigh,qún dài cài
+52,Nori,김,geem,gim,のり,noh-ree,nori,紫菜,dzuh-tsigh,zǐ cài
